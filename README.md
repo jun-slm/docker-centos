@@ -1,6 +1,6 @@
 # Docker sur CentOS : installation, images et conteneurs
 
-**Auteur :** Junaid Saleem — BTS SIO, option SISR  
+**Auteur :** Junaid Saleem 
 **Contexte :** SAE « Installation d’un poste pour le développement ».
 
 ## Objectif
