@@ -1,6 +1,6 @@
 # Docker sur CentOS : installation, images et conteneurs
 
-**Auteur :** Junaid Saleem , BUT Informatique (1re année)
+**Auteur :** Junaid Saleem , BUT Informatique (1re année).
 **Contexte :** SAE « Installation d’un poste pour le développement ».
 
 ## Objectif
@@ -100,4 +100,4 @@ Vérification : `docker images` doit afficher `adminetu/test:sae`. Le conteneur 
 
 ## Auteur
 
-Junaid Saleem — [LinkedIn](https://linkedin.com/in/junaidsaleem-contact)
+Junaid Saleem - [LinkedIn](https://linkedin.com/in/junaidsaleem-contact)
