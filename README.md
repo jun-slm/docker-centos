@@ -1,6 +1,6 @@
 # Docker sur CentOS : installation, images et conteneurs
 
-**Auteur :** Junaid Saleem 
+**Auteur :** Junaid Saleem , BUT Informatique (1re année)
 **Contexte :** SAE « Installation d’un poste pour le développement ».
 
 ## Objectif
